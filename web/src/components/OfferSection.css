@@ -1,0 +1,103 @@
+/* Offer Section - Aligned with Reference Design */
+.offer-section {
+    padding: var(--section-space) 0;
+    background-color: var(--color-white);
+}
+
+.offer-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: start;
+}
+
+.offer-details h2 {
+    font-family: var(--font-serif);
+    font-size: clamp(1.75rem, 3vw, 2.5rem);
+    color: var(--color-navy-dark);
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+
+.offer-list {
+    list-style: none;
+    padding: 0;
+}
+
+.offer-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.list-icon {
+    font-size: 1.5rem;
+    flex-shrink: 0;
+}
+
+.list-content strong {
+    display: block;
+    font-family: var(--font-serif);
+    font-size: 1.1rem;
+    color: var(--color-navy-dark);
+    margin-bottom: 4px;
+    font-weight: 600;
+}
+
+.list-content p {
+    color: var(--color-text-light);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.offer-card {
+    background: var(--color-navy-dark);
+    padding: 50px;
+    color: var(--color-white);
+    box-shadow: 20px 20px 0 var(--color-gold);
+}
+
+.card-heading {
+    font-family: var(--font-serif);
+    font-size: clamp(1.25rem, 2vw, 1.75rem);
+    color: var(--color-white);
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.target-list {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 30px;
+}
+
+.target-list li {
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 0.95rem;
+    opacity: 0.9;
+}
+
+.target-list li:last-child {
+    border-bottom: none;
+}
+
+@media (max-width: 960px) {
+    .offer-layout {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .offer-card {
+        box-shadow: 15px 15px 0 var(--color-gold);
+    }
+}
+
+@media (max-width: 480px) {
+    .offer-card {
+        padding: 30px 20px;
+        box-shadow: 10px 10px 0 var(--color-gold);
+    }
+}

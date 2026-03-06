@@ -1,0 +1,130 @@
+/* 
+   CONMAX LP HOTEL - DESIGN SYSTEM V5
+   Aligned with Conmax Proteção Patrimonial for brand consistency.
+   High-end magazine design and luxury corporate aesthetics.
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,400;0,700;0,800;1,400;1,700&display=swap');
+
+:root {
+  /* Colors - Brand Editorial */
+  --color-navy-dark: #001a2e;
+  --color-navy: #002b4a;
+  --color-gold: #C5A048;
+  --color-gold-light: #E0C782;
+
+  /* Semantic Colors */
+  --color-white: #FFFFFF;
+  --color-offwhite: #FBFBFB;
+  --color-text-main: #2D2D2D;
+  --color-text-light: #4A4A4A;
+  --color-text-muted: #888888;
+
+  /* Typography */
+  --font-serif: 'Playfair Display', serif;
+  --font-sans: 'Montserrat', sans-serif;
+
+  /* Spacing */
+  --section-space: 120px;
+  --container-width: 1140px;
+
+  /* Borders & Shadow */
+  --border-light: 1px solid rgba(0, 0, 0, 0.06);
+  --border-gold: 1px solid rgba(197, 160, 72, 0.3);
+  --shadow-premium: 0 30px 60px rgba(0, 26, 46, 0.08);
+}
+
+/* --- RESET & BASE --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-text-main);
+  background-color: var(--color-white);
+  line-height: 1.8;
+  font-weight: 400;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--color-navy-dark);
+}
+
+.text-italic {
+  font-style: italic;
+  font-family: var(--font-serif);
+}
+
+.text-gold {
+  color: var(--color-gold);
+}
+
+/* --- UTILITIES --- */
+.container {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.section-padding {
+  padding: var(--section-space) 0;
+}
+
+.bg-navy {
+  background-color: var(--color-navy-dark);
+  color: var(--color-white);
+}
+
+.bg-offwhite {
+  background-color: var(--color-offwhite);
+}
+
+.center-text {
+  text-align: center;
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 1024px) {
+  :root {
+    --section-space: 80px;
+  }
+
+  .container {
+    padding: 0 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --section-space: 60px;
+  }
+
+  .container {
+    padding: 0 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  :root {
+    --section-space: 50px;
+  }
+
+  .container {
+    padding: 0 15px;
+  }
+}

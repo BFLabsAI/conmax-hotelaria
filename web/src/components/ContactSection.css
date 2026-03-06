@@ -1,0 +1,125 @@
+/* Contact Section - Aligned with Reference (CTA Form Premium) */
+.contact-section {
+    background: var(--color-navy-dark);
+    padding: 100px 0;
+    color: var(--color-white);
+}
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 60px;
+    align-items: start;
+}
+
+.contact-info .section-title {
+    font-family: var(--font-serif);
+    font-size: clamp(1.75rem, 4vw, 3rem);
+    color: var(--color-white);
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.contact-info .section-description {
+    opacity: 0.7;
+    margin-bottom: 30px;
+    color: var(--color-white);
+}
+
+.contact-highlights {
+    list-style: none;
+    padding: 0;
+}
+
+.contact-highlights li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 0.95rem;
+    margin-bottom: 16px;
+    opacity: 0.85;
+}
+
+.contact-highlights .icon {
+    font-size: 1.25rem;
+}
+
+/* Form Premium */
+.form-premium {
+    background: var(--color-white);
+    padding: 60px;
+    color: var(--color-text-main);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group.full-width {
+    grid-column: span 2;
+}
+
+.form-group label {
+    display: block;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: var(--color-text-muted);
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    background: #f4f4f4;
+    font-family: var(--font-sans);
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    background: #e8e8e8;
+}
+
+.form-submit {
+    grid-column: span 2;
+    margin-top: 20px;
+}
+
+@media (max-width: 960px) {
+    .contact-layout {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+}
+
+@media (max-width: 768px) {
+    .contact-section {
+        padding: 60px 0;
+    }
+
+    .form-premium {
+        grid-template-columns: 1fr;
+        padding: 40px 30px;
+    }
+
+    .form-group.full-width,
+    .form-submit {
+        grid-column: span 1;
+    }
+}
+
+@media (max-width: 480px) {
+    .form-premium {
+        padding: 30px 20px;
+    }
+}

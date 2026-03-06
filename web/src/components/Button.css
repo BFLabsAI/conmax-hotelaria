@@ -1,0 +1,62 @@
+/* Buttons - Aligned with Reference Design */
+.btn {
+    display: inline-block;
+    padding: 16px 40px;
+    font-family: var(--font-sans);
+    font-weight: 700;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    position: relative;
+    overflow: hidden;
+    text-decoration: none;
+    text-align: center;
+}
+
+.btn-primary {
+    background: var(--color-gold);
+    color: var(--color-white);
+}
+
+.btn-primary:hover {
+    background: #af8d3d;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(197, 160, 72, 0.3);
+}
+
+.btn-secondary {
+    background: transparent;
+    border: 1px solid var(--color-gold);
+    color: var(--color-gold);
+}
+
+.btn-secondary:hover {
+    background: var(--color-gold);
+    color: var(--color-white);
+}
+
+.btn-tertiary {
+    background: transparent;
+    color: var(--color-gold);
+    padding: 12px 0;
+    text-decoration: underline;
+}
+
+.btn-tertiary:hover {
+    color: #af8d3d;
+}
+
+.btn-full {
+    width: 100%;
+}
+
+@media (max-width: 480px) {
+    .btn {
+        padding: 14px 30px;
+        font-size: 0.75rem;
+        width: 100%;
+    }
+}

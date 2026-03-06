@@ -1,0 +1,96 @@
+/* Problem Section - Aligned with Reference Design (Editorial Cards) */
+.problem-section {
+    padding: var(--section-space) 0;
+    background-color: var(--color-white);
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+.section-title {
+    font-family: var(--font-serif);
+    font-size: clamp(1.75rem, 4vw, 3rem);
+    font-weight: 700;
+    color: var(--color-navy-dark);
+    margin-bottom: 20px;
+}
+
+.text-primary {
+    color: var(--color-gold);
+    font-style: italic;
+}
+
+.section-description {
+    max-width: 700px;
+    margin: 0 auto;
+    font-size: clamp(0.95rem, 1.2vw, 1.1rem);
+    color: var(--color-text-light);
+    line-height: 1.7;
+}
+
+/* Editorial Grid */
+.problem-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.problem-card {
+    padding: 50px;
+    background: var(--color-white);
+    border: var(--border-light);
+    transition: all 0.4s ease;
+}
+
+.problem-card:hover {
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-premium);
+}
+
+.card-icon {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.card-title {
+    font-family: var(--font-serif);
+    font-size: clamp(1.25rem, 2vw, 1.5rem);
+    margin-bottom: 15px;
+    color: var(--color-navy);
+}
+
+.card-text {
+    font-size: clamp(0.9rem, 1.2vw, 1rem);
+    line-height: 1.7;
+    color: var(--color-text-light);
+}
+
+@media (max-width: 1024px) {
+    .problem-cards {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+
+    .problem-card {
+        padding: 40px;
+    }
+}
+
+@media (max-width: 768px) {
+    .problem-cards {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .problem-card {
+        padding: 35px;
+    }
+}
+
+@media (max-width: 480px) {
+    .problem-card {
+        padding: 30px 25px;
+    }
+}

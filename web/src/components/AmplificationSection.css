@@ -1,0 +1,122 @@
+/* Amplification Section - Fixed 1|1 Grid Style */
+.amplification-section {
+    padding: 100px 0;
+    background: var(--color-offwhite);
+    overflow: hidden;
+}
+
+.amplification-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    /* Space between image and text */
+    align-items: center;
+}
+
+.amplification-image {
+    width: 100%;
+    min-width: auto;
+    height: 600px;
+    background-image: url('/luxury_hotel_lobby_reception_v3.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: var(--color-navy-dark);
+    box-shadow: var(--shadow-heavy);
+}
+
+.amplification-content {
+    position: relative;
+    /* Reset from absolute */
+    right: auto;
+    top: auto;
+    transform: none;
+    width: 100%;
+    min-width: auto;
+    max-width: none;
+    background: var(--color-navy-dark);
+    padding: 60px;
+    color: var(--color-white);
+    box-shadow: 10px 10px 0 var(--color-gold);
+    /* Adjusted shadow for grid look */
+    z-index: 10;
+    /* Ensure it fills the height if needed, or stays compact */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.amplification-pretitle {
+    font-size: 0.75rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    opacity: 0.8;
+    color: var(--color-gold);
+    /* Gold accent for pretitle */
+    font-family: var(--font-sans);
+    font-weight: 600;
+}
+
+.amplification-title {
+    font-family: var(--font-serif);
+    color: var(--color-white);
+    font-size: clamp(2rem, 3vw, 2.8rem);
+    margin-bottom: 30px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.amplification-description {
+    font-size: 1.05rem;
+    opacity: 0.9;
+    margin-bottom: 25px;
+    line-height: 1.8;
+}
+
+.amplification-btn {
+    align-self: flex-start;
+    margin-top: 30px;
+}
+
+@media (max-width: 1024px) {
+    .amplification-layout {
+        grid-template-columns: 1fr;
+        /* Stack vertically on smaller tablets/mobile */
+        gap: 0;
+    }
+
+    .amplification-image {
+        height: 450px;
+    }
+
+    .amplification-content {
+        box-shadow: none;
+        /* Simplify on mobile */
+        padding: 50px 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    .amplification-image {
+        height: 300px;
+    }
+
+    .amplification-content {
+        width: 95%;
+        padding: 40px 30px;
+        margin: -40px auto 0;
+        box-shadow: 10px 10px 0 var(--color-gold);
+    }
+}
+
+@media (max-width: 480px) {
+    .amplification-image {
+        height: 250px;
+    }
+
+    .amplification-content {
+        padding: 30px 20px;
+        box-shadow: 8px 8px 0 var(--color-gold);
+    }
+}
